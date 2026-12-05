@@ -56,7 +56,7 @@ dependencies {
     implementation 'androidx.compose.ui:ui-tooling-preview:1.1.0'
     implementation 'androidx.compose.material:material:1.1.0'
 // Другие зависимости Jetpack Compose...
-    implementation 'pro.progr:flow:0.0.1-alpha'
+    implementation 'pro.progr:flow:2.0.0-alpha'
 }
 ```
 
@@ -65,15 +65,15 @@ dependencies {
         maven {
             url "https://maven.pkg.github.com/anastas-makar/Flow"
             credentials {
-                credentials {
-                    username = System.getenv("GITHUB_USERNAME")
-                    password = System.getenv("GITHUB_TOKEN")
-                }
+                username = System.getenv("GITHUB_USERNAME")
+                password = System.getenv("GITHUB_TOKEN")
             }
         }
 ```
 
-Для того, чтобы получить доступ к к Github Packages, подставьте ваш логин и токен/пароль от github в поля `username` и `password`.
+Для доступа к GitHub Packages задайте имя пользователя GitHub и токен с правом чтения пакетов.
+
+При push в `master` (или `main`) GitHub Actions запускает тесты release-варианта и публикует пакет `pro.progr:flow:2.0.0-alpha` в GitHub Packages.
 
 ## Лицензия
 

@@ -15,8 +15,8 @@ android {
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles "consumer-rules.pro"
 
-        versionCode 2
-        versionName "0.1.0-alpha"
+        versionCode 3
+        versionName "0.1.1-alpha"
     }
 
     buildTypes {
@@ -72,7 +72,7 @@ publishing {
         release(MavenPublication) {
             groupId = 'pro.progr'
             artifactId = 'flow'
-            version = '2.0.0-alpha'
+            version = '2.0.1-alpha'
             afterEvaluate {
                 from components.release
             }

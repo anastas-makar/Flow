@@ -5,11 +5,11 @@
     <string name="right">Вправо</string>
 
     <!-- days of week -->
-    <string name="monday">пн</string>
-    <string name="tuesday">вт</string>
-    <string name="wednesday">ср</string>
-    <string name="thursday">чт</string>
-    <string name="friday">пт</string>
-    <string name="saturday">сб</string>
-    <string name="sunday">вс</string>
+    <string name="monday">Пн</string>
+    <string name="tuesday">Вт</string>
+    <string name="wednesday">Ср</string>
+    <string name="thursday">Чт</string>
+    <string name="friday">Пт</string>
+    <string name="saturday">Сб</string>
+    <string name="sunday">Вс</string>
 </resources>
